@@ -1,0 +1,16 @@
+# FastAPI and web server
+fastapi==0.115.12
+uvicorn[standard]==0.34.3
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Supabase client
+supabase==2.13.0
+
+# Google Generative AI (Gemini)
+google-generativeai==0.8.4
+
+# Additional useful dependencies
+pydantic==2.10.5
+pydantic-settings==2.10.1
